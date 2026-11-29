@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:58:25+07:00",
+ "updated": "2026-11-30T01:58:15+07:00",
  "totals": {
   "views": 0,
   "likes": 0,
@@ -300,6 +300,15 @@
    "shares": 0,
    "avg_watch": null,
    "full_watch": null
+  },
+  {
+   "day": "2026-11-30",
+   "views": 0,
+   "videos": 0,
+   "likes": 0,
+   "shares": 0,
+   "avg_watch": null,
+   "full_watch": null
   }
  ],
  "tuning": [
@@ -380,7 +389,7 @@
   }
  ],
  "trends": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "season": [
    {
     "moment": "True-crime season, long dark evenings",
@@ -404,62 +413,32 @@
    {
     "title": "You Can See Everything",
     "about": "2026 documentary film",
-    "views": 303366
-   },
-   {
-    "title": "Blade Runner 2099",
-    "about": "2026 American television miniseries",
-    "views": 225836
+    "views": 206596
    },
    {
     "title": "The Mosquito Bowl",
     "about": "2026 film by Peter Berg",
-    "views": 213349
+    "views": 148233
    },
    {
-    "title": "The Body (TV series)",
-    "about": "American television series",
-    "views": 180671
+    "title": "Blade Runner 2099",
+    "about": "2026 American television miniseries",
+    "views": 143316
    },
    {
     "title": "The Hunting Wives",
     "about": "American drama television series",
-    "views": 167145
+    "views": 134427
+   },
+   {
+    "title": "The Body (TV series)",
+    "about": "American television series",
+    "views": 120633
    },
    {
     "title": "Hexed (2026 film)",
     "about": "2026 film by Fawn Veerasunthorn and Jason Hand",
-    "views": 155527
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "about": "2026 film by David Fincher",
-    "views": 154882
-   },
-   {
-    "title": "The Odyssey (2026 film)",
-    "about": "Film by Christopher Nolan",
-    "views": 133456
-   },
-   {
-    "title": "XXX (2002 film)",
-    "about": "American action film directed by Rob Cohen",
-    "views": 121701
-   },
-   {
-    "title": "Yeh Prem Mol Liya",
-    "about": "2026 Indian film by Sooraj Barjatya",
-    "views": 115129
-   },
-   {
-    "title": "From (TV series)",
-    "about": "2022 American horror television series",
-    "views": 114437
-   },
-   {
-    "title": "Steps (film)",
-    "about": "2026 Netflix animated film",
-    "views": 109553
+    "views": 104578
    },
    {
     "title": "Gunmaaster G9",
@@ -467,14 +446,44 @@
     "views": 101894
    },
    {
-    "title": "Mr. Irrelevant (film)",
-    "about": "Upcoming film by Jonathan Levine",
-    "views": 98982
+    "title": "Yeh Prem Mol Liya",
+    "about": "2026 Indian film by Sooraj Barjatya",
+    "views": 99250
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "about": "2026 film by David Fincher",
+    "views": 96480
+   },
+   {
+    "title": "The Odyssey (2026 film)",
+    "about": "Film by Christopher Nolan",
+    "views": 92936
+   },
+   {
+    "title": "From (TV series)",
+    "about": "2022 American horror television series",
+    "views": 79341
+   },
+   {
+    "title": "Steps (film)",
+    "about": "2026 Netflix animated film",
+    "views": 73451
+   },
+   {
+    "title": "Hanuman Ansh",
+    "about": "2026 Indian film by Vishal Chaturvedi",
+    "views": 69644
    },
    {
     "title": "Ebenezer (2026 film)",
     "about": "Film by Ti West",
-    "views": 94740
+    "views": 66807
+   },
+   {
+    "title": "Scene (2026 film)",
+    "about": "Indian film by Jithu Madhavan",
+    "views": 66159
    }
   ]
  },
