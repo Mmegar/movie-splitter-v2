@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:01:21+07:00",
+ "updated": "2026-11-30T20:01:29+07:00",
  "totals": {
   "views": 98922,
   "likes": 2182,
@@ -7,8 +7,8 @@
   "shares": 24,
   "saves": 264,
   "videos": 34,
-  "avg_watch": 4.9,
-  "full_watch": 1.2
+  "avg_watch": 11.2,
+  "full_watch": 3.4
  },
  "videos": [
   {
@@ -292,6 +292,9 @@
    "saves": 0,
    "seconds": 165,
    "url": "https://www.tiktok.com/@starctacher/video/7701895083997662482",
+   "avg_watch": 0.0,
+   "full_watch": 0.0,
+   "followers": 0,
    "movie": "Elysium (2013)",
    "mode": "recap",
    "part": 3
@@ -307,6 +310,9 @@
    "saves": 0,
    "seconds": 189,
    "url": "https://www.tiktok.com/@starctacher/video/7701894250211855634",
+   "avg_watch": 0.0,
+   "full_watch": 0.0,
+   "followers": 0,
    "movie": "Elysium (2013)",
    "mode": "recap",
    "part": 2
@@ -322,6 +328,9 @@
    "saves": 0,
    "seconds": 204,
    "url": "https://www.tiktok.com/@starctacher/video/7701568703707499784",
+   "avg_watch": 3.88,
+   "full_watch": 0.0,
+   "followers": 0,
    "movie": "Blink Twice (2024)",
    "mode": "stretch",
    "part": 5
@@ -337,6 +346,9 @@
    "saves": 0,
    "seconds": 231,
    "url": "https://www.tiktok.com/@starctacher/video/7701568290807631111",
+   "avg_watch": 25.45,
+   "full_watch": 5.3,
+   "followers": 0,
    "movie": "Blink Twice (2024)",
    "mode": "stretch",
    "part": 4
@@ -352,6 +364,9 @@
    "saves": 0,
    "seconds": 224,
    "url": "https://www.tiktok.com/@starctacher/video/7701567691546512658",
+   "avg_watch": 36.27,
+   "full_watch": 12.1,
+   "followers": 0,
    "movie": "Blink Twice (2024)",
    "mode": "highlights",
    "part": 5
@@ -367,6 +382,9 @@
    "saves": 0,
    "seconds": 295,
    "url": "https://www.tiktok.com/@starctacher/video/7701567031132376328",
+   "avg_watch": 57.29,
+   "full_watch": 17.9,
+   "followers": 0,
    "movie": "Blink Twice (2024)",
    "mode": "highlights",
    "part": 4
@@ -382,6 +400,9 @@
    "saves": 1,
    "seconds": 240,
    "url": "https://www.tiktok.com/@starctacher/video/7701565624010591495",
+   "avg_watch": 9.67,
+   "full_watch": 1.4,
+   "followers": 0,
    "movie": "Blink Twice (2024)",
    "mode": "highlights",
    "part": 3
@@ -397,6 +418,9 @@
    "saves": 0,
    "seconds": 235,
    "url": "https://www.tiktok.com/@starctacher/video/7701563082467790087",
+   "avg_watch": 15.71,
+   "full_watch": 3.1,
+   "followers": 0,
    "movie": "Blink Twice (2024)",
    "mode": "highlights",
    "part": 2
@@ -412,6 +436,9 @@
    "saves": 0,
    "seconds": 229,
    "url": "https://www.tiktok.com/@starctacher/video/7701562686290677010",
+   "avg_watch": 16.52,
+   "full_watch": 1.0,
+   "followers": 0,
    "movie": "Blink Twice (2024)",
    "mode": "highlights",
    "part": 1
@@ -427,6 +454,9 @@
    "saves": 0,
    "seconds": 127,
    "url": "https://www.tiktok.com/@starctacher/video/7701560554845998356",
+   "avg_watch": 45.79,
+   "full_watch": 28.2,
+   "followers": 0,
    "movie": "Blink Twice (2024)",
    "mode": "recap",
    "part": 5
@@ -442,6 +472,9 @@
    "saves": 0,
    "seconds": 123,
    "url": "https://www.tiktok.com/@starctacher/video/7701482449565437205",
+   "avg_watch": 15.38,
+   "full_watch": 5.1,
+   "followers": 0,
    "movie": "Blink Twice (2024)",
    "mode": "recap",
    "part": 5
@@ -457,6 +490,9 @@
    "saves": 0,
    "seconds": 190,
    "url": "https://www.tiktok.com/@starctacher/video/7701429584889187604",
+   "avg_watch": 13.45,
+   "full_watch": 2.3,
+   "followers": 1,
    "movie": "Blink Twice (2024)",
    "mode": "recap",
    "part": 4
@@ -472,6 +508,9 @@
    "saves": 0,
    "seconds": 175,
    "url": "https://www.tiktok.com/@starctacher/video/7701424569441144085",
+   "avg_watch": 8.96,
+   "full_watch": 3.0,
+   "followers": 0,
    "movie": "Blink Twice (2024)",
    "mode": "recap",
    "part": 3
@@ -487,6 +526,9 @@
    "saves": 0,
    "seconds": 117,
    "url": "https://www.tiktok.com/@starctacher/video/7701421580294950164",
+   "avg_watch": 8.68,
+   "full_watch": 3.0,
+   "followers": 0,
    "movie": "Blink Twice (2024)",
    "mode": "recap",
    "part": 2
@@ -502,6 +544,9 @@
    "saves": 0,
    "seconds": 158,
    "url": "https://www.tiktok.com/@starctacher/video/7701420887173565717",
+   "avg_watch": 6.16,
+   "full_watch": 1.4,
+   "followers": 0,
    "movie": "Blink Twice (2024)",
    "mode": "recap",
    "part": 1
@@ -633,8 +678,8 @@
     4,
     922
    ],
-   "avg_watch": null,
-   "full_watch": null
+   "avg_watch": 20.2,
+   "full_watch": 6.4
   },
   "Fall (2022)": {
    "videos": 2,
@@ -949,8 +994,8 @@
    "videos": 34,
    "likes": 2182,
    "shares": 24,
-   "avg_watch": 4.9,
-   "full_watch": 1.2
+   "avg_watch": 11.2,
+   "full_watch": 3.4
   }
  ],
  "tuning": [
