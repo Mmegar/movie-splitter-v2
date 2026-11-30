@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-30T20:01:29+07:00",
+ "updated": "2026-12-01T01:59:33+07:00",
  "totals": {
-  "views": 98922,
-  "likes": 2182,
+  "views": 98928,
+  "likes": 2183,
   "comments": 20,
   "shares": 24,
   "saves": 264,
   "videos": 34,
-  "avg_watch": 11.2,
-  "full_watch": 3.4
+  "avg_watch": 11.8,
+  "full_watch": 4.3
  },
  "videos": [
   {
@@ -465,7 +465,7 @@
    "id": "7701482449565437205",
    "desc": "They drink what might be snake venom to get their memories back 🥃 The plan starts, and it gets messy fast. Part 5 🎬 · Follow so you don't miss Part 6 🔔 #BlinkTwice #ChanningTatum #NaomiAckie #AliaShawkat #movie",
    "created": 1793141125,
-   "views": 639,
+   "views": 644,
    "likes": 7,
    "comments": 0,
    "shares": 0,
@@ -483,7 +483,7 @@
    "id": "7701429584889187604",
    "desc": "The party gets wild, and then someone gets bitten 🐍 Nobody wants to leave, but one woman is begging them to. Part 4 🎬 · Part 5 coming soon ⏳ #BlinkTwice #ChanningTatum #NaomiAckie #AliaShawkat #movie",
    "created": 1793128818,
-   "views": 922,
+   "views": 923,
    "likes": 12,
    "comments": 0,
    "shares": 0,
@@ -562,6 +562,9 @@
    "saves": 1,
    "seconds": 229,
    "url": "https://www.tiktok.com/@starctacher/video/7701305352616332564",
+   "avg_watch": 7.08,
+   "full_watch": 0.9,
+   "followers": 0,
    "movie": "Fall (2022)",
    "mode": "stretch",
    "part": 2
@@ -577,6 +580,9 @@
    "saves": 0,
    "seconds": 210,
    "url": "https://www.tiktok.com/@starctacher/video/7701304386814758164",
+   "avg_watch": 4.74,
+   "full_watch": 0.5,
+   "followers": 0,
    "movie": "Fall (2022)",
    "mode": "stretch",
    "part": 1
@@ -586,12 +592,15 @@
    "desc": "Tag someone who needs to see this 👇 Part 4 🎬 · Part 5 is up next 👀 #fyp #foryou #viral #movie #movieclips",
    "created": 1791868175,
    "views": 35600,
-   "likes": 775,
+   "likes": 776,
    "comments": 9,
    "shares": 8,
    "saves": 85,
    "seconds": 71,
    "url": "https://www.tiktok.com/@starctacher/video/7696015184623570196",
+   "avg_watch": 18.3,
+   "full_watch": 8.8,
+   "followers": 30,
    "movie": "Elysium (2013)",
    "mode": "recap",
    "part": 1
@@ -606,7 +615,10 @@
    "shares": 13,
    "saves": 175,
    "seconds": 75,
-   "url": "https://www.tiktok.com/@starctacher/video/7695891942626053396"
+   "url": "https://www.tiktok.com/@starctacher/video/7695891942626053396",
+   "avg_watch": 35.25,
+   "full_watch": 35.7,
+   "followers": 25
   }
  ],
  "movies": {
@@ -647,7 +659,7 @@
   "Elysium (2013)": {
    "videos": 8,
    "views": 35602,
-   "likes": 776,
+   "likes": 777,
    "comments": 9,
    "shares": 8,
    "saves": 85,
@@ -659,12 +671,12 @@
     1,
     35600
    ],
-   "avg_watch": 0.0,
-   "full_watch": 0.0
+   "avg_watch": 2.3,
+   "full_watch": 1.1
   },
   "Blink Twice (2024)": {
    "videos": 13,
-   "views": 3420,
+   "views": 3426,
    "likes": 55,
    "comments": 0,
    "shares": 3,
@@ -672,11 +684,11 @@
    "modes": {
     "stretch": 59,
     "highlights": 941,
-    "recap": 2420
+    "recap": 2426
    },
    "best_part": [
     4,
-    922
+    923
    ],
    "avg_watch": 20.2,
    "full_watch": 6.4
@@ -695,8 +707,8 @@
     2,
     400
    ],
-   "avg_watch": null,
-   "full_watch": null
+   "avg_watch": 5.9,
+   "full_watch": 0.7
   }
  },
  "history": [
@@ -996,6 +1008,15 @@
    "shares": 24,
    "avg_watch": 11.2,
    "full_watch": 3.4
+  },
+  {
+   "day": "2026-12-01",
+   "views": 98928,
+   "videos": 34,
+   "likes": 2183,
+   "shares": 24,
+   "avg_watch": 11.8,
+   "full_watch": 4.3
   }
  ],
  "tuning": [
@@ -1076,16 +1097,8 @@
   }
  ],
  "trends": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "season": [
-   {
-    "moment": "True-crime season, long dark evenings",
-    "genres": [
-     "Crime",
-     "Thriller",
-     "Mystery"
-    ]
-   },
    {
     "moment": "Christmas holidays",
     "genres": [
@@ -1100,77 +1113,77 @@
    {
     "title": "You Can See Everything",
     "about": "2026 documentary film",
-    "views": 323073
+    "views": 226833
    },
    {
     "title": "The Mosquito Bowl",
     "about": "2026 film by Peter Berg",
-    "views": 223954
+    "views": 154882
    },
    {
     "title": "The Hunting Wives",
     "about": "American drama television series",
-    "views": 210020
+    "views": 147491
    },
    {
     "title": "Blade Runner 2099",
     "about": "2026 American television miniseries",
-    "views": 207852
+    "views": 133143
    },
    {
     "title": "The Body (TV series)",
     "about": "American television series",
-    "views": 186288
-   },
-   {
-    "title": "Hexed (2026 film)",
-    "about": "2026 film by Fawn Veerasunthorn and Jason Hand",
-    "views": 156751
+    "views": 127980
    },
    {
     "title": "Gunmaaster G9",
     "about": "2026 Indian Hindi-language action thriller film by Aditya Datt",
-    "views": 155492
-   },
-   {
-    "title": "Yeh Prem Mol Liya",
-    "about": "2026 Indian film by Sooraj Barjatya",
-    "views": 148557
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "about": "2026 film by David Fincher",
-    "views": 140609
-   },
-   {
-    "title": "The Odyssey (2026 film)",
-    "about": "Film by Christopher Nolan",
-    "views": 140234
+    "views": 114341
    },
    {
     "title": "Bigg Boss (Hindi TV series) season 20",
     "about": "Season of television series",
-    "views": 127497
+    "views": 107468
+   },
+   {
+    "title": "Yeh Prem Mol Liya",
+    "about": "2026 Indian film by Sooraj Barjatya",
+    "views": 104155
+   },
+   {
+    "title": "Hexed (2026 film)",
+    "about": "2026 film by Fawn Veerasunthorn and Jason Hand",
+    "views": 103783
+   },
+   {
+    "title": "The Odyssey (2026 film)",
+    "about": "Film by Christopher Nolan",
+    "views": 96715
    },
    {
     "title": "From (TV series)",
     "about": "2022 American horror television series",
-    "views": 126794
+    "views": 89818
    },
    {
     "title": "Hanuman Ansh",
     "about": "2026 Indian film by Vishal Chaturvedi",
-    "views": 120980
+    "views": 89727
    },
    {
-    "title": "Steps (film)",
-    "about": "2026 Netflix animated film",
-    "views": 110195
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "about": "2026 film by David Fincher",
+    "views": 89357
    },
    {
     "title": "Scene (2026 film)",
     "about": "Indian film by Jithu Madhavan",
-    "views": 109248
+    "views": 81913
+   },
+   {
+    "title": "Steps (film)",
+    "about": "2026 Netflix animated film",
+    "views": 73792
    }
   ]
  },
