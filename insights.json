@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T13:59:35+07:00",
+ "updated": "2026-12-01T19:59:21+07:00",
  "totals": {
-  "views": 112184,
+  "views": 112205,
   "likes": 2291,
   "comments": 21,
   "shares": 24,
@@ -69,7 +69,7 @@
    "id": "7704917083850542356",
    "desc": "A duke bets everything on a desert alliance, then gets hit with a vision 🌪️ Part 3 🎬 · Follow so you don't miss Part 4 🔔 #Dune #TimotheChalamet #RebeccaFerguson #OscarIsaac #movie",
    "created": 1793940811,
-   "views": 356,
+   "views": 357,
    "likes": 2,
    "comments": 0,
    "shares": 0,
@@ -483,7 +483,7 @@
    "id": "7701429584889187604",
    "desc": "The party gets wild, and then someone gets bitten 🐍 Nobody wants to leave, but one woman is begging them to. Part 4 🎬 · Part 5 coming soon ⏳ #BlinkTwice #ChanningTatum #NaomiAckie #AliaShawkat #movie",
    "created": 1793128818,
-   "views": 924,
+   "views": 926,
    "likes": 12,
    "comments": 0,
    "shares": 0,
@@ -729,7 +729,7 @@
    "id": "7699805601295060230",
    "desc": "The bunker turns deadly, the acid goes everywhere, and the girl in the suit makes a run for it 🔥 Hold on tight. Part 8 🎬 · That's the last part. Follow for more 🍿 #10CloverfieldLane #JohnGoodman #MaryElizabethWinstead #JohnGallagherJr #movie",
    "created": 1792750705,
-   "views": 8023,
+   "views": 8040,
    "likes": 26,
    "comments": 1,
    "shares": 0,
@@ -783,7 +783,7 @@
    "id": "7699805194829286676",
    "desc": "A stolen keychain, an airlock, and a woman outside begging to get in 😱 Michelle makes a choice that could end everything. Part 5 🎬 · Part 6 coming soon ⏳ #10CloverfieldLane #JohnGoodman #MaryElizabethWinstead #JohnGallagherJr #movie",
    "created": 1792750608,
-   "views": 440,
+   "views": 441,
    "likes": 4,
    "comments": 0,
    "shares": 0,
@@ -906,13 +906,13 @@
  "movies": {
   "Dune (2021)": {
    "videos": 6,
-   "views": 1829,
+   "views": 1830,
    "likes": 25,
    "comments": 0,
    "shares": 0,
    "saves": 1,
    "modes": {
-    "recap": 1829
+    "recap": 1830
    },
    "best_part": [
     4,
@@ -958,7 +958,7 @@
   },
   "Blink Twice (2024)": {
    "videos": 13,
-   "views": 3428,
+   "views": 3430,
    "likes": 55,
    "comments": 0,
    "shares": 3,
@@ -966,11 +966,11 @@
    "modes": {
     "stretch": 59,
     "highlights": 941,
-    "recap": 2428
+    "recap": 2430
    },
    "best_part": [
     4,
-    924
+    926
    ],
    "avg_watch": 20.2,
    "full_watch": 6.4
@@ -1012,17 +1012,17 @@
   },
   "10 Cloverfield Lane (2016)": {
    "videos": 8,
-   "views": 10446,
+   "views": 10464,
    "likes": 48,
    "comments": 1,
    "shares": 0,
    "saves": 6,
    "modes": {
-    "recap": 10446
+    "recap": 10464
    },
    "best_part": [
     8,
-    8023
+    8040
    ],
    "avg_watch": 8.5,
    "full_watch": 5.2
@@ -1328,7 +1328,7 @@
   },
   {
    "day": "2026-12-01",
-   "views": 112184,
+   "views": 112205,
    "videos": 50,
    "likes": 2291,
    "shares": 24,
@@ -1430,77 +1430,77 @@
    {
     "title": "You Can See Everything",
     "about": "2026 documentary film",
-    "views": 226833
-   },
-   {
-    "title": "The Mosquito Bowl",
-    "about": "2026 film by Peter Berg",
-    "views": 154882
+    "views": 320582
    },
    {
     "title": "The Hunting Wives",
     "about": "American drama television series",
-    "views": 147491
+    "views": 217423
    },
    {
-    "title": "Blade Runner 2099",
-    "about": "2026 American television miniseries",
-    "views": 133143
+    "title": "The Mosquito Bowl",
+    "about": "2026 film by Peter Berg",
+    "views": 209577
    },
    {
     "title": "The Body (TV series)",
     "about": "American television series",
-    "views": 127980
+    "views": 189524
+   },
+   {
+    "title": "Blade Runner 2099",
+    "about": "2026 American television miniseries",
+    "views": 185140
    },
    {
     "title": "Gunmaaster G9",
     "about": "2026 Indian Hindi-language action thriller film by Aditya Datt",
-    "views": 114341
-   },
-   {
-    "title": "Bigg Boss (Hindi TV series) season 20",
-    "about": "Season of television series",
-    "views": 107468
-   },
-   {
-    "title": "Yeh Prem Mol Liya",
-    "about": "2026 Indian film by Sooraj Barjatya",
-    "views": 104155
+    "views": 157676
    },
    {
     "title": "Hexed (2026 film)",
     "about": "2026 film by Fawn Veerasunthorn and Jason Hand",
-    "views": 103783
+    "views": 149645
    },
    {
-    "title": "The Odyssey (2026 film)",
-    "about": "Film by Christopher Nolan",
-    "views": 96715
+    "title": "Yeh Prem Mol Liya",
+    "about": "2026 Indian film by Sooraj Barjatya",
+    "views": 143605
    },
    {
-    "title": "From (TV series)",
-    "about": "2022 American horror television series",
-    "views": 89818
-   },
-   {
-    "title": "Hanuman Ansh",
-    "about": "2026 Indian film by Vishal Chaturvedi",
-    "views": 89727
+    "title": "Bigg Boss (Hindi TV series) season 20",
+    "about": "Season of television series",
+    "views": 140630
    },
    {
     "title": "The Further Mis-Adventures of Cliff Booth",
     "about": "2026 film by David Fincher",
-    "views": 89357
+    "views": 132390
+   },
+   {
+    "title": "From (TV series)",
+    "about": "2022 American horror television series",
+    "views": 132258
+   },
+   {
+    "title": "The Odyssey (2026 film)",
+    "about": "Film by Christopher Nolan",
+    "views": 129103
+   },
+   {
+    "title": "Hanuman Ansh",
+    "about": "2026 Indian film by Vishal Chaturvedi",
+    "views": 121638
    },
    {
     "title": "Scene (2026 film)",
     "about": "Indian film by Jithu Madhavan",
-    "views": 81913
+    "views": 121016
    },
    {
     "title": "Steps (film)",
     "about": "2026 Netflix animated film",
-    "views": 73792
+    "views": 97893
    }
   ]
  },
