@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:00:16+07:00",
+ "updated": "2026-12-04T02:00:30+07:00",
  "totals": {
   "views": 0,
   "likes": 0,
@@ -336,6 +336,15 @@
    "shares": 0,
    "avg_watch": null,
    "full_watch": null
+  },
+  {
+   "day": "2026-12-04",
+   "views": 0,
+   "videos": 0,
+   "likes": 0,
+   "shares": 0,
+   "avg_watch": null,
+   "full_watch": null
   }
  ],
  "tuning": [
@@ -416,7 +425,7 @@
   }
  ],
  "trends": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "season": [
    {
     "moment": "Christmas holidays",
@@ -430,39 +439,19 @@
   ],
   "trending": [
    {
-    "title": "You Can See Everything",
-    "about": "2026 documentary film",
-    "views": 247005
-   },
-   {
-    "title": "The Hunting Wives",
-    "about": "American drama television series",
-    "views": 192347
-   },
-   {
-    "title": "The Body (TV series)",
-    "about": "American television series",
-    "views": 167532
-   },
-   {
     "title": "The Great Escaper",
     "about": "2023 biographical drama film by Oliver Parker",
     "views": 157212
    },
    {
-    "title": "Voltron (film)",
-    "about": "Upcoming film by Rawson Marshall Thurber",
-    "views": 128593
+    "title": "You Can See Everything",
+    "about": "2026 documentary film",
+    "views": 153256
    },
    {
-    "title": "Blade Runner 2099",
-    "about": "2026 American television miniseries",
-    "views": 125719
-   },
-   {
-    "title": "The Mosquito Bowl",
-    "about": "2026 film by Peter Berg",
-    "views": 123556
+    "title": "The Hunting Wives",
+    "about": "American drama television series",
+    "views": 122415
    },
    {
     "title": "Ramayana (2026 film)",
@@ -470,29 +459,14 @@
     "views": 116383
    },
    {
-    "title": "From (TV series)",
-    "about": "2022 American horror television series",
-    "views": 111280
+    "title": "Voltron (film)",
+    "about": "Upcoming film by Rawson Marshall Thurber",
+    "views": 109138
    },
    {
-    "title": "Scene (2026 film)",
-    "about": "Indian film by Jithu Madhavan",
-    "views": 102490
-   },
-   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "about": "2026 film by David Fincher",
-    "views": 102054
-   },
-   {
-    "title": "Gunmaaster G9",
-    "about": "2026 Indian Hindi-language action thriller film by Aditya Datt",
-    "views": 100794
-   },
-   {
-    "title": "Hexed (2026 film)",
-    "about": "2026 film by Fawn Veerasunthorn and Jason Hand",
-    "views": 100042
+    "title": "The Body (TV series)",
+    "about": "American television series",
+    "views": 105988
    },
    {
     "title": "Trinity (2026 TV series)",
@@ -500,9 +474,44 @@
     "views": 90894
    },
    {
-    "title": "Yeh Prem Mol Liya",
-    "about": "2026 Indian film by Sooraj Barjatya",
-    "views": 90796
+    "title": "Blade Runner 2099",
+    "about": "2026 American television miniseries",
+    "views": 73722
+   },
+   {
+    "title": "The Mosquito Bowl",
+    "about": "2026 film by Peter Berg",
+    "views": 68861
+   },
+   {
+    "title": "From (TV series)",
+    "about": "2022 American horror television series",
+    "views": 68840
+   },
+   {
+    "title": "Zulu (1964 film)",
+    "about": "1964 film by Cy Endfield",
+    "views": 66825
+   },
+   {
+    "title": "Scene (2026 film)",
+    "about": "Indian film by Jithu Madhavan",
+    "views": 63387
+   },
+   {
+    "title": "The Cider House Rules",
+    "about": "1999 film by Lasse Hallström",
+    "views": 62392
+   },
+   {
+    "title": "The Italian Job",
+    "about": "1969 British film by Peter Collinson",
+    "views": 61641
+   },
+   {
+    "title": "Alfie (1966 film)",
+    "about": "1966 film by Lewis Gilbert",
+    "views": 60611
    }
   ]
  },
