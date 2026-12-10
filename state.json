@@ -1,13 +1,13 @@
 {
  "version": 1,
- "updated": "2026-12-10T18:00:47+13:00",
+ "updated": "2026-12-10T18:00:49+13:00",
  "run": {
-  "active": true,
+  "active": false,
   "run_id": 48476181980,
   "started": "2026-12-10T18:00:47+13:00",
   "movie": null,
   "mode": null,
-  "stage": "idle",
+  "stage": "done",
   "part": null,
   "parts_total": null
  },
